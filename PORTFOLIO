@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Bilal Photographe</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>Bilal Photographe</h1>
+            <p>Portfolio</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Filtres -->
+    <section class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="paysages">Paysages</button>
+        <button class="filter-btn" data-filter="sports">Sports</button>
+        <button class="filter-btn" data-filter="celebrites">Célébrités</button>
+        <button class="filter-btn" data-filter="villes">Villes</button>
+        <button class="filter-btn" data-filter="familles">Familles</button>
+    </section>
+
+    <!-- Galerie Portfolio -->
+    <section class="portfolio-gallery">
+        <div class="portfolio-item paysages">
+            <img src="assets/images/paysage1.jpg" alt="Paysage 1" class="portfolio-img">
+            <div class="overlay">
+                <p>Montagnes enneigées</p>
+            </div>
+        </div>
+        <div class="portfolio-item sports">
+            <img src="assets/images/sport1.jpg" alt="Sport 1" class="portfolio-img">
+            <div class="overlay">
+                <p>Match de football</p>
+            </div>
+        </div>
+        <div class="portfolio-item celebrites">
+            <img src="assets/images/celebrite1.jpg" alt="Célébrité 1" class="portfolio-img">
+            <div class="overlay">
+                <p>Portrait d'artiste</p>
+            </div>
+        </div>
+        <!-- Ajoute d'autres images ici -->
+    </section>
+
+    <!-- Modal pour affichage plein écran -->
+    <div id="photo-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <div class="modal-content">
+            <img id="modal-img" src="" alt="">
+            <div class="modal-description">
+                <p id="modal-text"></p>
+            </div>
+            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>

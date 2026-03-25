@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilal Photographe | Photographie Professionnelle</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>Bilal Photographe</h1>
+            <p>Capturer l'émotion, immortaliser l'instant</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Bienvenue sur mon univers photographique</h2>
+            <p>Je suis Bilal, photographe professionnel basé en France. Passionné par les paysages, les portraits et les moments uniques, je mets mon expertise à votre service pour des clichés inoubliables.</p>
+            <a href="#prestations" class="btn">Découvrir mes prestations</a>
+        </div>
+    </section>
+
+    <!-- Galerie d'aperçu -->
+    <section class="gallery-preview">
+        <h2>Quelques-unes de mes réalisations</h2>
+        <div class="gallery-grid">
+            <img src="assets/images/photo1.jpg" alt="Paysage" class="gallery-img">
+            <img src="assets/images/photo2.jpg" alt="Sport" class="gallery-img">
+            <img src="assets/images/photo3.jpg" alt="Célébrité" class="gallery-img">
+            <img src="assets/images/photo4.jpg" alt="Ville" class="gallery-img">
+        </div>
+    </section>
+
+    <!-- Prestations -->
+    <section id="prestations" class="prestations">
+        <h2>Mes prestations</h2>
+        <div class="prestations-grid">
+            <div class="prestation-card">
+                <i class="fas fa-mountain"></i>
+                <h3>Paysages</h3>
+                <p>Immortalisez les plus beaux paysages naturels ou urbains.</p>
+            </div>
+            <div class="prestation-card">
+                <i class="fas fa-running"></i>
+                <h3>Sports</h3>
+                <p>Capturer l'énergie et l'émotion des événements sportifs.</p>
+            </div>
+            <div class="prestation-card">
+                <i class="fas fa-star"></i>
+                <h3>Célébrités</h3>
+                <p>Photographie de portraits pour artistes et personnalités.</p>
+            </div>
+            <div class="prestation-card">
+                <i class="fas fa-city"></i>
+                <h3>Villes</h3>
+                <p>Reportages urbains et architecture.</p>
+            </div>
+            <div class="prestation-card">
+                <i class="fas fa-users"></i>
+                <h3>Familles</h3>
+                <p>Séances photo pour immortaliser vos moments en famille.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2>Contactez-moi</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> contact@bilal-photographe.fr</p>
+                <p><i class="fab fa-instagram"></i> <a href="https://instagram.com/bilal_photographe" target="_blank">@bilal_photographe</a></p>
+            </div>
+            <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <input type="text" name="name" placeholder="Votre nom" required>
+                <input type="email" name="email" placeholder="Votre email" required>
+                <textarea name="message" placeholder="Votre message" required></textarea>
+                <button type="submit" class="btn">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Bilal Photographe. Tous droits réservés.</p>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
